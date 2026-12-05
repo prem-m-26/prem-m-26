@@ -31,12 +31,18 @@ const prem = {
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,threejs,html,css&perline=8" alt="frontend" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,html,css&perline=9" alt="frontend" />
   </a>
   <br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,bun,postgres,supabase,vercel,postman,git,github,vscode&perline=10" alt="backend and tools" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,supabase,gcp,vercel,postman,git,github,vscode&perline=11" alt="backend and tools" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/MCP-7c3aed?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/RAG-302b63?style=for-the-badge" alt="RAG" />
 </p>
 
 ---
