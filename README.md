@@ -72,7 +72,6 @@ const prem = {
 </p>
 
 <h3 align="center">Thanks for stopping by!</h3>
-<p align="center"><i>Feel free to reach out if you want to build something together.</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
