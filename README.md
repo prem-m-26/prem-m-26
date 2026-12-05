@@ -1,11 +1,11 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Hey,%20I'm%20Prem%20👋&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Builder%20@%20Nano%20Nino&descAlignY=58&descSize=20&animation=fadeIn" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Hey,%20I'm%20Prem%20👋&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Builder%20@%20Courserev%20AI&descAlignY=58&descSize=20&animation=fadeIn" alt="header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/prem-m-26">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-stack%20developer%20%E2%9A%A1;TypeScript%20all%20the%20way%20down%20%F0%9F%A7%A0;Shipping%20dashboards%2C%20APIs%20%26%20AI%20tools%20%F0%9F%9A%80;Turning%20coffee%20into%20production%20code%20%E2%98%95" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=620&lines=AI%20Engineer%20%F0%9F%A4%96;Full%20Stack%20Developer%20%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,17 +20,17 @@
 
 ```ts
 const prem = {
-  role:        "Full-Stack Developer",
-  company:     "Nano Nino",
-  focus:       ["Web apps", "Dashboards", "APIs", "AI-powered tools"],
+  role:        "AI Engineer & Full-Stack Developer",
+  company:     "Courserev AI",
+  focus:       ["AI agents", "LLM apps", "Web apps", "APIs"],
   languages:   ["TypeScript", "JavaScript", "SQL"],
-  currently:   "Building billing & analytics dashboards 📊",
+  currently:   "Building AI-powered products at Courserev AI 🤖",
   learning:    "LLM agents, observability, and scaling systems",
   funFact:     "I debug faster with lo-fi on 🎧",
 };
 ```
 
-- 🔭 Working on **[Dashboard](https://github.com/prem-m-26/Dashboard)** — a billing dashboard built with TypeScript
+- 🔭 Building **AI-powered products** at **Courserev AI**
 - 🌱 Leveling up in **AI agents**, **cloud infra** and **API design**
 - 🤝 Open to collaborating on **SaaS**, **dev tools** and **AI products**
 - 💬 Ask me about **TypeScript, React, Node & Postgres**
@@ -52,52 +52,6 @@ const prem = {
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=vscode,postman,figma,linux,bash,npm,vite,prisma&perline=8" alt="tools" />
   </a>
-</p>
-
----
-
-## 🚀 Featured Project
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/prem-m-26/Dashboard">Dashboard</a></h3>
-      <p>A billing dashboard for tracking usage, costs and invoices at a glance.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔜 Coming soon</h3>
-      <p>Something cool is cooking. Watch this space 👀</p>
-      <p>
-        <img src="https://img.shields.io/badge/Status-In%20Progress-7c3aed?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details" />
-</p>
-
-<p align="center">
-  <img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" />
-  <img height="170" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="top languages" />
-  <img height="170" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most commit language" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=prem-m-26&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=prem-m-26&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
 </p>
 
 ---
