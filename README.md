@@ -71,6 +71,9 @@ const prem = {
   <a href="mailto:mprem5032@gmail.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
+<h3 align="center">Thanks for stopping by!</h3>
+<p align="center"><i>Feel free to reach out if you want to build something together.</i></p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
 </p>
