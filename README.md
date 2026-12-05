@@ -35,7 +35,11 @@ const prem = {
   </a>
   <br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,supabase,gcp,vercel,postman,git,github,vscode&perline=11" alt="backend and tools" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,prisma,supabase,redis,gcpe&perline=11" alt="backend" />
+  </a>
+  <br/>
+  <a>
+    <img src="https://skillicons.dev/icons?i=vercel,postman,git,github,vscode&perline=11" alt="tools" />
   </a>
 </p>
 
