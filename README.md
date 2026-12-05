@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/prem-m-26">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-stack+developer+⚡;TypeScript+all+the+way+down+🧠;Shipping+dashboards%2C+APIs+%26+AI+tools+🚀;Turning+coffee+into+production+code+☕" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-stack%20developer%20%E2%9A%A1;TypeScript%20all%20the%20way%20down%20%F0%9F%A7%A0;Shipping%20dashboards%2C%20APIs%20%26%20AI%20tools%20%F0%9F%9A%80;Turning%20coffee%20into%20production%20code%20%E2%98%95" alt="Typing SVG" />
   </a>
 </p>
 
@@ -83,8 +83,13 @@ const prem = {
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=prem-m-26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prem-m-26&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="top languages" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details" />
+</p>
+
+<p align="center">
+  <img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" />
+  <img height="170" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="top languages" />
+  <img height="170" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most commit language" />
 </p>
 
 <p align="center">
